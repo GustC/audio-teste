@@ -29,28 +29,6 @@ class _HomeState extends State<Home> {
   final player = AudioPlayer();
   bool loading = true;
   Duration? audioDuration;
-  // Future<void> enableCommunicationMode() async {
-  //   final session = await AudioSession.instance;
-
-  //   await session.configure(
-  //     const AudioSessionConfiguration(
-  //       avAudioSessionCategory: AVAudioSessionCategory.playAndRecord,
-  //       avAudioSessionCategoryOptions: AVAudioSessionCategoryOptions.allowBluetooth,
-  //       avAudioSessionMode: AVAudioSessionMode.voiceChat,
-
-  //       androidAudioAttributes: AndroidAudioAttributes(usage: AndroidAudioUsage.voiceCommunication, contentType: AndroidAudioContentType.speech),
-
-  //       androidAudioFocusGainType: AndroidAudioFocusGainType.gain,
-  //       androidWillPauseWhenDucked: false,
-  //     ),
-  //   );
-
-  //   await session.setActive(true);
-  // }
-  // Future<void> _initAudioSession() async {
-  //   final session = await AudioSession.instance;
-  //   await session.configure(const AudioSessionConfiguration.music());
-  // }
 
   @override
   void initState() {
